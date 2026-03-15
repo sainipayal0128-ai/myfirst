@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Details</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .form-box {
+            width: 450px;
+            margin: 40px auto;
+            border: 1px solid #000;
+            padding: 20px;
+        }
+        h2 {
+            text-align: center;
+        }
+        label {
+            display: inline-block;
+            width: 130px;
+            margin-bottom: 10px;
+        }
+        input[type="text"],
+        input[type="email"] {
+            width: 220px;
+        }
+        .note {
+            font-size: 12px;
+            margin-top: 10px;
+        }
+        .submit-btn {
+            text-align: center;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Contact Details</h2>
+
+<div class="form-box">
+    <form>
+        <p>Please enter your personal details:</p>
+
+        <label>First name:* </label>
+        <input type="text" required><br>
+
+        <label>Last name:* </label>
+        <input type="text" required><br>
+
+        <label>Street address: </label>
+        <input type="text"><br>
+
+        <label>Town/city: </label>
+        <input type="text"><br>
+
+        <label>Postcode/zip: </label>
+        <input type="text"><br>
+
+        <label>Telephone: </label>
+        <input type="text"><br>
+
+        <label>Mobile: </label>
+        <input type="text"><br>
+
+        <label>Email address:* </label>
+        <input type="email" required><br>
+
+        <p class="note">Fields marked * are required.</p>
+
+        <div class="submit-btn">
+            <input type="submit" value="Submit">
+        </div>
+    </form>
+</div>
+
+</body> 
+</html>
+
+
